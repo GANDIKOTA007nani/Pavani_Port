@@ -5,14 +5,12 @@ import {
   MailOutlined,
   PhoneOutlined,
   LinkedinOutlined,
-  GithubOutlined,
   ArrowRightOutlined,
   CodeOutlined,
   DatabaseOutlined,
   CloudOutlined,
   ToolOutlined,
   SafetyOutlined,
-  RocketOutlined,
   TrophyOutlined
 } from '@ant-design/icons';
 import { motion } from 'framer-motion';
@@ -749,13 +747,7 @@ function App() {
     visible: { opacity: 1, y: 0, transition: { duration: 0.6 } }
   };
 
-  const staggerChildren = {
-    visible: {
-      transition: {
-        staggerChildren: 0.1
-      }
-    }
-  };
+  
 
   const skills = [
     {
